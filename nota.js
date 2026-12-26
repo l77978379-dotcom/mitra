@@ -4,7 +4,7 @@ import { rp, statusBayar } from './hitung.js';
 import { ambil } from './data.js';
 
 export const perusahaan = { nama: 'Mitra ZANET', logo: '' };
-export const logo = () => perusahaan.logo || 'icons/logo.svg';
+export const logo = () => perusahaan.logo || 'logo.svg';
 
 export function bukaNota(t, mitraNama) {
   const sisa = t.total - t.dibayar;
