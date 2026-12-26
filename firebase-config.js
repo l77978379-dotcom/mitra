@@ -1,10 +1,10 @@
-// GANTI bagian ini dengan konfigurasi proyek Firebase Anda (lihat panduan).
-// Selama masih "ISI_...", aplikasi berjalan dalam MODE CONTOH (data tidak disimpan).
+// Konfigurasi proyek Firebase Mitra ZANET. Nilai ini memang boleh publik;
+// data dilindungi oleh login dan firestore.rules.
 export const firebaseConfig = {
-  apiKey: "ISI_API_KEY",
-  authDomain: "ISI_PROJECT_ID.firebaseapp.com",
-  projectId: "ISI_PROJECT_ID",
-  storageBucket: "ISI_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "ISI_SENDER_ID",
-  appId: "ISI_APP_ID"
+  apiKey: "AIzaSyAqLYUJbq7ZSGelteiArU4h2Bfhyf5gNSs",
+  authDomain: "mitrazanet-b9e36.firebaseapp.com",
+  projectId: "mitrazanet-b9e36",
+  storageBucket: "mitrazanet-b9e36.firebasestorage.app",
+  messagingSenderId: "543712869418",
+  appId: "1:543712869418:web:d428eea54674189daa5753"
 };
